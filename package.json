@@ -1,0 +1,15 @@
+{
+"name": "musicfy",
+"version": "1.0.0",
+"main": "index.js",
+"type": "commonjs",
+"scripts": {
+"start": "node index.js"
+},
+"dependencies": {
+"discord.js": "^14.14.1",
+"@discordjs/voice": "^0.17.0",
+"play-dl": "^1.9.7",
+"fs-extra": "^11.2.0"
+}
+}
